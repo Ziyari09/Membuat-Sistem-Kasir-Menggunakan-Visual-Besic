@@ -1,0 +1,1 @@
+Aplikasi kasir apotek berbasis Visual Basic adalah program desktop yang membantu kasir dan pengelola apotek mencatat penjualan obat, menghitung total bayar secara otomatis, serta memantau stok obat agar tidak kehabisan 
