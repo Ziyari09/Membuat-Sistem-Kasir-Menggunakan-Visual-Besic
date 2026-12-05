@@ -1,0 +1,9 @@
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\bin\Debug\Aplikasi Apotik.exe
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\bin\Debug\Aplikasi Apotik.pdb
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\bin\Debug\Aplikasi Apotik.xml
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\obj\x86\Debug\Aplikasi_Apotik.Form1.resources
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\obj\x86\Debug\Aplikasi_Apotik.Resources.resources
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\obj\x86\Debug\Aplikasi Apotik.vbproj.GenerateResource.Cache
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\obj\x86\Debug\Aplikasi Apotik.exe
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\obj\x86\Debug\Aplikasi Apotik.xml
+c:\users\hp\documents\visual studio 2010\Projects\Aplikasi Apotik\Aplikasi Apotik\obj\x86\Debug\Aplikasi Apotik.pdb
